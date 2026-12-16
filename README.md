@@ -12,7 +12,7 @@ Lors de mes stages, j’ai travaillé sur l’assistance aux utilisateurs, le br
 | [VPN IPsec avec Cisco](projets/vpn-ipsec-cisco.md) | Connectivité intersites et compteurs de chiffrement vérifiés |
 | [GLPI et Active Directory](projets/glpi-active-directory.md) | Authentification et attribution de droits distincts par groupe |
 | [Stockage iSCSI Debian et Windows Server](projets/stockage-iscsi.md) | Accès au partage autorisé et refus sur un partage hors périmètre |
-| [Bureau à distance et MFA](projets/rds-mfa.md) | Serveur MFA validé ; parcours RDS complet restant à tester |
+| [Bureau à distance et MFA](projets/rds-mfa.md) | Test du serveur MFA via RADIUS réussi |
 | [Supervision Zabbix avec Docker](projets/zabbix-docker.md) | Remontée de métriques d’une VM Debian vérifiée |
 
 ## Autres TP documentés dans le Drive
@@ -34,7 +34,7 @@ Lors de mes stages, j’ai travaillé sur l’assistance aux utilisateurs, le br
 
 | Projet | Ce que je présente |
 | --- | --- |
-| [Segmenter un réseau avec OPNsense et Proxmox](projets/segmentation-opnsense.md) | VLAN, filtrage entre zones, plan de validation |
+| [Segmenter un réseau avec OPNsense et Proxmox](projets/segmentation-opnsense.md) | VLAN et règles de filtrage configurés entre les zones |
 | [Sécuriser l’accès d’administration à un bastion Debian](projets/bastion-teleport.md) | SSH par clé, Teleport local, accès de secours |
 
 **Environnement de pratique :** Debian, Windows, VMware ESXi, Proxmox VE, Hyper-V et Veeam Backup. J’ai également travaillé sur des commutateurs HP, Aruba, Cisco et Ubiquiti.
