@@ -39,4 +39,6 @@ Lors de mes stages, j’ai travaillé sur l’assistance aux utilisateurs, le br
 
 **Environnement de pratique :** Debian, Windows, VMware ESXi, Proxmox VE, Hyper-V et Veeam Backup. J’ai également travaillé sur des commutateurs HP, Aruba, Cisco et Ubiquiti.
 
+**Maîtrise de PostgreSQL et de n8n :** déploiement d’une base de données dédiée et mise en place d’un workflow d’automatisation testé dans mon homelab.
+
 Les schémas sont simplifiés. Les adresses, noms internes, identifiants et configurations réelles ne sont pas publiés.
