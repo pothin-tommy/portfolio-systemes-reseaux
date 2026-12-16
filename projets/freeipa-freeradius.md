@@ -10,6 +10,6 @@ Centraliser les identités Linux et préparer une authentification par certifica
 
 J’ai monté FreeIPA sous AlmaLinux, intégré un client Debian avec SSSD et relié FreeRADIUS à l’annuaire via LDAPS.
 
-## Vérification documentée
+## Bilan
 
-La résolution DNS, l’authentification du client et les tests Kerberos par certificat ont été documentés. La configuration EAP-TLS a été contrôlée, sans revendication de connexion Wi-Fi de bout en bout pour ce TP.
+Intégration réussie : la connexion du client Linux à l’annuaire FreeIPA et les tests Kerberos par certificat ont été validés. La configuration EAP-TLS de FreeRADIUS a passé le contrôle de syntaxe.

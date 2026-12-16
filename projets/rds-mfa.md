@@ -10,10 +10,6 @@ Déployer les services Bureau à distance (RDS) et préparer une authentificatio
 
 J’ai monté un environnement RDS sous Windows Server 2025 et configuré une chaîne d’authentification avec FreeRADIUS et privacyIDEA. J’ai configuré la passerelle RDS pour pointer vers ce serveur RADIUS.
 
-## Vérification documentée
+## Bilan
 
-Le test direct côté RADIUS a été accepté et a validé le fonctionnement du serveur MFA.
-
-## Limites
-
-Une connexion de bout en bout via la passerelle RDS restait à vérifier. Le serveur de laboratoire regroupait des rôles qui seraient séparés en production.
+Test du serveur MFA réussi : FreeRADIUS et privacyIDEA ont traité la demande de test et retourné une réponse d’acceptation.

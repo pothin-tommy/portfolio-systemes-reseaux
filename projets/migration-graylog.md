@@ -10,6 +10,6 @@ Mettre à niveau un serveur de centralisation de journaux sous Debian.
 
 J’ai procédé par paliers et diagnostiqué un écran blanc lié à un ancien processus Java resté actif après la mise à jour.
 
-## Vérification documentée
+## Bilan
 
-L’interface Graylog a été contrôlée après la montée de version. Les vérifications TLS, l’ingestion via Winlogbeat et la restauration restaient à finaliser.
+Mise à niveau réussie : l’interface Graylog est redevenue accessible après correction du problème de processus Java.

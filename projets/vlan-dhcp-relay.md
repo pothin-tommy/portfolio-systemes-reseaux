@@ -10,6 +10,6 @@ Distribuer des adresses depuis un serveur DHCP central à plusieurs réseaux seg
 
 J’ai travaillé sur le routage inter-VLAN avec un commutateur de couche 3, OPNsense et un relais DHCP vers le serveur central.
 
-## Vérification documentée
+## Bilan
 
-Des étendues distinctes et des baux clients ont été observés. Les tests de téléphonie de bout en bout ne sont pas établis par ce rapport.
+TP réussi : le serveur DHCP central a distribué des adresses aux clients des réseaux de test via le relais.

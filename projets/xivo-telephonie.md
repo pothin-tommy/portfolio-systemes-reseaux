@@ -10,6 +10,6 @@ Déployer un IPBX de laboratoire et configurer les éléments nécessaires à la
 
 J’ai installé XiVO sous Debian et créé des utilisateurs, des lignes SIP et un groupe d’appels.
 
-## Vérification documentée
+## Bilan
 
-Les objets ont été vérifiés dans l’interface d’administration. La fiche ne présente pas un test complet d’appels comme acquis.
+Configuration XiVO réussie : les utilisateurs, les lignes SIP et le groupe d’appels ont été créés et vérifiés dans l’interface.

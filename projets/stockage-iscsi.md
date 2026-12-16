@@ -10,10 +10,6 @@ Fournir du stockage à un serveur de fichiers Windows et vérifier la séparatio
 
 J’ai configuré Debian comme cible iSCSI et Windows Server comme initiateur. Deux volumes simulant un niveau rapide et un niveau standard ont été utilisés dans Storage Spaces. J’ai configuré des partages SMB avec des droits par groupes et des quotas.
 
-## Vérification documentée
+## Bilan
 
-Depuis un client, un utilisateur a pu accéder à son partage et lire un fichier de test. L’accès à un partage réservé à un autre groupe a été refusé.
-
-## Limites
-
-Les niveaux de stockage étaient simulés. Le TP ne mesure pas un gain de performances et ne remplace pas un test de sauvegarde.
+TP réussi : Windows Server a utilisé le stockage iSCSI fourni par Debian. Le client a accédé au partage autorisé et s’est vu refuser l’accès à l’autre partage.

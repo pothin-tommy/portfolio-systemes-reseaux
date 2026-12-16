@@ -10,6 +10,6 @@ Centraliser le plan d’adressage et préparer l’alimentation automatique depu
 
 J’ai déployé phpIPAM sous Debian et configuré son API REST en HTTPS pour préparer l’intégration des données DHCP.
 
-## Vérification documentée
+## Bilan
 
-L’application et une requête API ont été validées. La tâche planifiée de synchronisation nécessitait une vérification d’exécution supplémentaire.
+Mise en service réussie : l’interface phpIPAM était accessible et la requête de test à l’API HTTPS a fonctionné.

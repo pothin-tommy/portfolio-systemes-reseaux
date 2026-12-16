@@ -10,6 +10,6 @@ Gérer les mots de passe des administrateurs locaux et contrôler qui peut les c
 
 J’ai utilisé Windows LAPS natif, préparé le schéma Active Directory et testé les autorisations de lecture dans le domaine.
 
-## Vérification documentée
+## Bilan
 
-Le refus initial et l’accès après délégation ont permis de vérifier la différence entre un compte non habilité dans ce contexte et un compte autorisé.
+TP réussi : la lecture a été refusée au compte non habilité dans le scénario de test, puis a fonctionné pour le compte doté des droits nécessaires.

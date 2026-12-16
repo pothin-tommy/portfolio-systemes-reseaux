@@ -10,6 +10,6 @@ Répartir le trafic entre plusieurs serveurs web Debian tout en conservant une b
 
 J’ai configuré HAProxy devant des serveurs Nginx/PHP utilisant la même base MariaDB.
 
-## Vérification documentée
+## Bilan
 
-Les vérifications ont confirmé l’accès aux serveurs web et l’écriture d’un message dans la base partagée. Ce TP ne prétend pas démontrer la haute disponibilité de la base.
+TP réussi : les serveurs web répondaient et l’écriture d’un message dans la base MariaDB partagée a été confirmée.

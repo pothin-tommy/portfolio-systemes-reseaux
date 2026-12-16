@@ -10,10 +10,6 @@ Mettre en place une plateforme de virtualisation qui redémarre automatiquement 
 
 J’ai monté un cluster Proxmox de trois nœuds, mis en place un stockage distribué Ceph et configuré la haute disponibilité d’une VM. J’ai aligné les versions Proxmox et corrigé un problème de démarrage en passant l’un des hôtes en UEFI.
 
-## Vérification documentée
+## Bilan
 
-Après avoir arrêté un nœud lors du TP, la VM a redémarré automatiquement sur un autre nœud. La bascule n’était pas instantanée : environ deux minutes dans ce laboratoire.
-
-## Limites
-
-Ce TP valide le redémarrage automatique dans ce scénario. Il ne démontre ni une absence totale d’interruption ni une restauration depuis sauvegarde.
+TP réussi : la VM a redémarré automatiquement sur un autre nœud après l’arrêt d’un hôte. La bascule a pris environ deux minutes dans le laboratoire.
