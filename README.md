@@ -4,6 +4,16 @@ Technicien supérieur systèmes et réseaux (TSSR), également titulaire du titr
 
 Lors de mes stages, j’ai travaillé sur l’assistance aux utilisateurs, le brassage en baie, les VLAN et le déploiement de serveurs. Ce portfolio présente des projets personnels qui prolongent cette pratique, avec les choix d’architecture et les vérifications réalisées.
 
+## 🛡️ Projet cybersécurité
+
+**Supervision, cybersécurité et automatisation d'une infrastructure**
+
+Intégration de **NetBox, Zabbix, Wazuh et n8n** ; historique PostgreSQL et tableau de bord Grafana. **47 événements centralisés sur un périmètre pilote.**
+
+[Découvrir le projet complet, l'architecture et les captures d'écran →](projets/supervision-cybersecurite.md)
+
+---
+
 ## Travaux pratiques TSSR
 
 | Projet | Résultat documenté |
@@ -36,7 +46,6 @@ Lors de mes stages, j’ai travaillé sur l’assistance aux utilisateurs, le br
 | --- | --- |
 | [Segmenter un réseau avec OPNsense et Proxmox](projets/segmentation-opnsense.md) | VLAN et règles de filtrage configurés entre les zones |
 | [Sécuriser l’accès d’administration à un bastion Debian](projets/bastion-teleport.md) | SSH par clé, Teleport local, accès de secours |
-| [Supervision, cybersécurité et automatisation d'une infrastructure](projets/supervision-cybersecurite.md) | Intégration NetBox, Zabbix, Wazuh et n8n ; historique PostgreSQL et tableau de bord Grafana, 47 événements centralisés sur un périmètre pilote. |
 
 **Environnement de pratique :** Debian, Windows, VMware ESXi, Proxmox VE, Hyper-V et Veeam Backup. J’ai également travaillé sur des commutateurs HP, Aruba, Cisco et Ubiquiti.
 
