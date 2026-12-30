@@ -1,6 +1,6 @@
 # Tommy Pothin | Systèmes et réseaux
 
-Technicien supérieur systèmes et réseaux (TSSR), également titulaire du titre de technicien d’assistance en informatique (TAI). Je recherche un poste de **technicien supérieur systèmes et réseaux** ou d’**administrateur systèmes et réseaux junior** à La Réunion.
+Technicien supérieur systèmes et réseaux (TSSR), également titulaire du titre de technicien d’assistance en informatique (TAI). Je recherche un poste de **technicien supérieur systèmes et réseaux** ou d’**administrateur systèmes et réseaux** à La Réunion.
 
 Lors de mes stages, j’ai travaillé sur l’assistance aux utilisateurs, le brassage en baie, les VLAN et le déploiement de serveurs. Ce portfolio présente des projets personnels qui prolongent cette pratique, avec les choix d’architecture et les vérifications réalisées.
 
