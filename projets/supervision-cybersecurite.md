@@ -10,6 +10,11 @@ Le projet reproduit plusieurs besoins d'une infrastructure d'entreprise : conna�
 
 ## Architecture de la solution
 
+![Schéma global anonymisé du homelab](homelab-architecture.png)
+
+*Vue logique du 30 décembre 2026 : accès privé, segmentation des VLAN, services et flux de supervision. Les projets en attente sont distingués des services opérationnels.*
+
+
 ```mermaid
 flowchart LR
     W["Wazuh • Sécurité"] -->|API HTTPS| N["n8n • Automatisation"]
