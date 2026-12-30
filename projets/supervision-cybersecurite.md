@@ -101,3 +101,30 @@ Ces chiffres correspondent à une exécution validée du workflow et à l'histor
 Cette réalisation démontre ma capacité à déployer des services complémentaires, sécuriser les communications, exploiter des API, automatiser le traitement des données et concevoir un tableau de bord utile à l'administration informatique. Elle associe systèmes, réseaux, cybersécurité et automatisation dans un projet concret et vérifié sur un périmètre de laboratoire.
 
 *Les captures ont été anonymisées : aucune adresse IP, donnée de connexion, clé, jeton ou information d'identification sensible n'est publiée.*
+
+
+## Évolution du projet : gestion des vulnérabilités (30 décembre 2026)
+
+J'ai complété la supervision avec un suivi opérationnel des CVE détectées par Wazuh. L'objectif est de distinguer les vulnérabilités pour lesquelles un correctif est indiqué de celles qui restent à surveiller.
+
+### Collecte et traitement automatisés
+
+- Inventaire des vulnérabilités collecté depuis Wazuh via une API sécurisée.
+- Workflows n8n planifiés toutes les 15 minutes, avec traitement JavaScript et contrôle de l'intégralité des réponses.
+- Déduplication par serveur et CVE, tout en conservant les logiciels concernés, la gravité et les scores CVSS disponibles.
+- Stockage du dernier inventaire complet dans PostgreSQL, séparément de l'historique des événements. Une collecte incomplète ne remplace pas le dernier relevé valide.
+
+### Tableau de bord d'aide à la remédiation
+
+- Synthèse par serveur et niveau de gravité, avec séparation des CVE avec ou sans version corrective indiquée.
+- Détail accessible en cliquant sur un serveur : CVE, logiciels et versions concernés, score, action recommandée et accès à la fiche officielle.
+- Indicateur de fraîcheur de collecte pour distinguer une absence de données d'une collecte interrompue.
+
+### Résultats vérifiés
+
+- Huit vulnérabilités de gravité moyenne corrigées sur le périmètre de test. Vérification du bon fonctionnement des services après installation des correctifs.
+- Disparition des CVE corrigées du relevé actualisé, sans effacement de l'historique.
+- Plusieurs centaines de détections répétées regroupées dans la collecte des CVE sans version corrective indiquée.
+- Exécution automatique de bout en bout validée, ainsi que l'actualisation des données dans Grafana et la navigation vers le détail par serveur.
+
+Ce suivi permet de prioriser les mises à jour et de poursuivre la veille lorsqu'un correctif n'est pas encore indiqué. Un compteur de correctifs à zéro ne signifie pas que l'infrastructure est dépourvue de vulnérabilités. Les données de sécurité du parc, les versions vulnérables et les configurations réelles ne sont pas publiées.
